@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CTF outputs (don't commit)
+/tmp/
+*.log
+foremost_out/
+
+# IDE
+.vscode/
+.idea/
